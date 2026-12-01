@@ -1,0 +1,42 @@
+{
+  "Version": "2008-10-17",
+  "Statement": [
+    {
+      "Sid": "AdminEverything",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "DeveloperRoleManagement",
+      "Effect": "Allow",
+      "Action": [
+        "iam:PassRole",
+        "iam:CreateAccessKey",
+        "iam:AttachUserPolicy"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "StorageFullAccess",
+      "Effect": "Allow",
+      "Action": "s3:*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "EverythingExceptBilling",
+      "Effect": "Allow",
+      "NotAction": [
+        "aws-portal:*",
+        "organizations:*"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "DescribeInstances",
+      "Effect": "Allow",
+      "Action": "ec2:DescribeInstances",
+      "Resource": "*"
+    }
+  ]
+}

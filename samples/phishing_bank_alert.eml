@@ -1,0 +1,59 @@
+Return-Path: <bounce@mailer-7731.sbi-helpdesk.ru>
+Received: from mail-gw.sbi-helpdesk.ru (unknown [198.51.100.23])
+	by mx.example.net with ESMTP id 4f2a91c7
+	for <student@example.net>; Fri, 20 Nov 2026 03:12:44 +0000
+Authentication-Results: mx.example.net;
+	spf=fail (sender IP is 198.51.100.23) smtp.mailfrom=sbi-helpdesk.ru;
+	dkim=none (message not signed);
+	dmarc=fail (p=REJECT) header.from=sbi-verify-secure.top
+Received-SPF: fail (mx.example.net: domain of sbi-helpdesk.ru does not designate 198.51.100.23 as permitted sender)
+X-Demo-Sample: Synthetic test message created for ConfigGuard and PhishGuard demonstrations
+From: "SBI Online Security" <security-alert@sbi-verify-secure.top>
+Reply-To: customer-care@sbi-helpdesk.ru
+To: student@example.net
+Subject: URGENT: Your account will be suspended within 24 hours
+Date: Fri, 20 Nov 2026 08:42:11 +0530
+Message-ID: <20261120034211.88213@sbi-helpdesk.ru>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="==demo_boundary_phish=="
+
+--==demo_boundary_phish==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+We detected unusual activity on your State Bank of India net banking account.
+Your account will be suspended within 24 hours unless you verify your account immediately.
+
+Confirm your identity and enter your password and OTP here:
+http://sbi-verify-secure.top/login.php?session=a8f3k2j9d0s1x7q4
+
+If the page does not open, use this backup link:
+http://203.0.113.45/sbi/kyc.php
+
+Failure to comply will result in permanent account closure.
+
+SBI Online Security Team
+
+--==demo_boundary_phish==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif;">
+    <p>Dear Customer,</p>
+    <p>We detected <b>unusual activity</b> on your State Bank of India net banking account.
+       Your account will be suspended within 24 hours unless you verify your account immediately.</p>
+    <p>
+      <a href="http://sbi-verify-secure.top/login.php?session=a8f3k2j9d0s1x7q4">https://www.sbi.co.in/secure/verify</a>
+    </p>
+    <p>
+      <a href="http://203.0.113.45/sbi/kyc.php">Verify Now</a>
+    </p>
+    <p>Failure to comply will result in permanent account closure. Please confirm your identity and enter your password and OTP.</p>
+    <p>SBI Online Security Team</p>
+  </body>
+</html>
+
+--==demo_boundary_phish==--

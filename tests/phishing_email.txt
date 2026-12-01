@@ -1,0 +1,15 @@
+From: Security Alert <support@sbi-kyc-verify-alert.xyz>
+To: user@example.com
+Subject: URGENT: Your Account Will Be Suspended in 24 Hours!
+
+Dear Customer,
+
+We detected unusual login activity on your bank account. Your KYC verification has expired and your account will be permanently blocked within 24 hours.
+
+Click the link below immediately to verify your identity and update your password:
+http://192.168.45.12/sbi-login/verify.php?user=update
+
+Failure to act immediately will result in account termination.
+
+Regards,
+Account Security Team

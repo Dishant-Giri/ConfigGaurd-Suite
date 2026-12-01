@@ -1,0 +1,52 @@
+Return-Path: <bounce+8812-142@bounces.news.example.com>
+Received: from mail-out.news.example.com (mail-out.news.example.com [192.0.2.55])
+	by mx.example.net with ESMTPS id 91c3d0aa
+	for <student@example.net>; Mon, 16 Nov 2026 05:30:02 +0000
+Authentication-Results: mx.example.net;
+	spf=pass (sender IP is 192.0.2.55) smtp.mailfrom=bounces.news.example.com;
+	dkim=pass header.d=news.example.com header.s=s1;
+	dmarc=pass (p=QUARANTINE) header.from=news.example.com
+Received-SPF: pass (mx.example.net: domain of bounces.news.example.com designates 192.0.2.55 as permitted sender)
+X-Demo-Sample: Synthetic test message created for ConfigGuard and PhishGuard demonstrations
+From: "The Dev Digest" <digest@news.example.com>
+Reply-To: digest@news.example.com
+To: student@example.net
+Subject: The Dev Digest #142: Python 3.14 tips, Flask patterns and a Kubernetes primer
+Date: Mon, 16 Nov 2026 11:00:00 +0530
+Message-ID: <issue-142.20261116@news.example.com>
+List-Unsubscribe: <https://news.example.com/unsubscribe?token=7f3a9c21d84e>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="==demo_boundary_news=="
+
+--==demo_boundary_news==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+The Dev Digest, issue 142
+
+This week:
+1. What is new in the latest Python release: https://docs.python.org/3/whatsnew/
+2. Application factory patterns in Flask: https://github.com/pallets/flask
+3. Read the full issue online: https://news.example.com/issue/142?utm_source=email
+
+You are receiving this because you subscribed to the Dev Digest.
+Unsubscribe any time: https://news.example.com/unsubscribe?token=7f3a9c21d84e
+
+--==demo_boundary_news==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Georgia, serif;">
+    <h2>The Dev Digest, issue 142</h2>
+    <ol>
+      <li><a href="https://docs.python.org/3/whatsnew/">What is new in the latest Python release</a></li>
+      <li><a href="https://github.com/pallets/flask">Application factory patterns in Flask</a></li>
+      <li><a href="https://news.example.com/issue/142?utm_source=email">Read the full issue online</a></li>
+    </ol>
+    <p style="font-size: 12px;">You are receiving this because you subscribed to the Dev Digest.
+      <a href="https://news.example.com/unsubscribe?token=7f3a9c21d84e">Unsubscribe</a></p>
+  </body>
+</html>
+
+--==demo_boundary_news==--

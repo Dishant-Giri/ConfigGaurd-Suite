@@ -1,0 +1,19 @@
+FROM ubuntu:latest
+
+ENV DB_PASSWORD=SuperSecret123
+ENV AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+ARG GITHUB_TOKEN=ghp_1234567890abcdefghijklmnopqrstuvwxyz
+
+RUN apt-get update && \
+    apt-get install -y curl openssh-server sudo python3 python3-pip
+
+RUN curl -sSL https://get.example-installer.com/setup.sh | bash
+
+ADD https://downloads.example.com/releases/app-1.4.2.tar.gz /opt/app/
+
+WORKDIR /app
+COPY . /app
+RUN pip3 install -r requirements.txt && chmod -R 777 /app
+
+EXPOSE 22 5000
+CMD ["python3", "app.py"]
